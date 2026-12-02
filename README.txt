@@ -18,3 +18,7 @@ Repository：https://github.com/q602184/xiaoyu-birthday
 index.html 已內嵌樣式與程式，可獨立載入；app.js 與 style.css 保留作為可讀原始檔。
 已完成正式站瀏覽器雙路線操作與窄版檢查；手機實機驗證仍待補。
 
+新版使用平衡權重；暖身不影響禮物評分。舊作答保留原版本，重玩使用新版。
+每台裝置總共可重玩三次；舊版已用一次者保留已用次數，剩餘兩次。
+背景音樂為本地原創音樂盒 assets/wish-music-box.wav，提供播放及音量控制。
+
