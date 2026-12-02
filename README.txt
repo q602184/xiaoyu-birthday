@@ -13,5 +13,8 @@ noindex 是搜尋索引提示，不能限制誰可以存取網站。
 插畫為依角色描述繪製的原創 SVG，尚未核對真實貓咪花紋。
 未使用圖片生成，未使用外部音樂或貓咪原始照片。
 
-正式發布及手機瀏覽器驗收仍待完成，請參閱同層交付說明。
+正式網址：https://q602184.github.io/xiaoyu-birthday/
+Repository：https://github.com/q602184/xiaoyu-birthday
+index.html 已內嵌樣式與程式，可獨立載入；app.js 與 style.css 保留作為可讀原始檔。
+已完成正式站瀏覽器雙路線操作與窄版檢查；手機實機驗證仍待補。
 
